@@ -11,8 +11,8 @@
   // tiers: 1 person | 2–3 people | 4–6 people | 7–12 people
   var STD = {
     '2D1N|Senaru Crater Rim': [152, 144, 141, 137],
-    '2D1N|Sembalun Crater Rim + Summit': [154, 147, 142, 139],
-    '3D2N': [172, 157, 152, 149],
+    '2D1N|Sembalun Crater Rim + Summit': [154, 135, 130, 127],
+    '3D2N': [172, 147, 143, 137],
     '4D3N': [352, 347, 297, 277]
   };
   var TIER_NAMES = ['1 person', '2–3 people', '4–6 people', '7–12 people'];
