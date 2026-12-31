@@ -2191,3 +2191,58 @@ details[open] {
     gap:26px;
   }
 }
+
+/* ---------- v8: closure notice 2027 + route notes ---------- */
+.closure {
+  display:grid;
+  grid-template-columns:1.4fr .6fr;
+  gap:28px;
+  align-items:center;
+  background:#fdf1ec;
+  border:1px solid #f3c9b6;
+  border-left:5px solid #c9580a;
+  border-radius:var(--r-lg);
+  padding:26px 28px;
+  margin-top:22px;
+}
+
+.closure h2 {
+  font-size:clamp(1.3rem,2.4vw,1.75rem);
+  margin-bottom:10px;
+}
+
+.closure p {
+  margin:0 0 8px;
+  color:var(--ink-2);
+}
+
+.closure-actions {
+  display:grid;
+  gap:10px;
+}
+
+.route-note {
+  font-size:.85rem;
+  font-weight:700;
+  color:#b0482a;
+  margin:0 0 6px;
+}
+
+.route-status {
+  margin-top:18px;
+}
+
+.card-h {
+  font-size:1.2rem;
+}
+
+.route .btn {
+  margin-top:4px;
+}
+
+@media (max-width:860px) {
+  .closure {
+    grid-template-columns:1fr;
+    padding:22px;
+  }
+}
